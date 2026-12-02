@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Feedback Form</title>
+
+    <style>
+        body {
+            background-color: #eaf2f8;
+            font-family: Arial;
+        }
+
+        .container {
+            background-color: white;
+            width: 500px;
+            margin: 40px auto;
+            padding: 30px;
+            border-radius: 15px;
+        }
+
+        h1 {
+            text-align: center;
+            color: #174a7e;
+        }
+
+        input, select, textarea {
+            width: 100%;
+            padding: 10px;
+            margin-top: 8px;
+            box-sizing: border-box;
+        }
+
+        .stars {
+            display: flex;
+            flex-direction: row-reverse;
+            justify-content: center;
+            font-size: 35px;
+        }
+
+        .stars input {
+            display: none;
+        }
+
+        .stars label {
+            color: lightgray;
+            cursor: pointer;
+        }
+
+        .stars input:checked ~ label,
+        .stars label:hover,
+        .stars label:hover ~ label {
+            color: orange;
+        }
+
+        button {
+            background-color: #174a7e;
+            color: white;
+            padding: 12px;
+            width: 100%;
+            border: none;
+            cursor: pointer;
+        }
+
+        a {
+            display: block;
+            text-align: center;
+            margin-top: 15px;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Student Feedback Form</h1>
+
+    <form>
+
+        <label>Student Name:</label>
+        <input type="text" placeholder="Enter your name" required>
+
+        <br><br>
+
+        <label>Register Number:</label>
+        <input type="text" placeholder="Enter register number" required>
+
+        <br><br>
+
+        <label>Department:</label>
+        <select required>
+            <option value="">Select Department</option>
+            <option>CSE</option>
+            <option>ECE</option>
+            <option>EEE</option>
+            <option>MECH</option>
+        </select>
+
+        <br><br>
+
+        <label>Rate Our Teaching:</label>
+
+        <div class="stars">
+            <input type="radio" id="star5" name="rating" value="5">
+            <label for="star5">&#9733;</label>
+
+            <input type="radio" id="star4" name="rating" value="4">
+            <label for="star4">&#9733;</label>
+
+            <input type="radio" id="star3" name="rating" value="3">
+            <label for="star3">&#9733;</label>
+
+            <input type="radio" id="star2" name="rating" value="2">
+            <label for="star2">&#9733;</label>
+
+            <input type="radio" id="star1" name="rating" value="1">
+            <label for="star1">&#9733;</label>
+        </div>
+
+        <br>
+
+        <label>Write Your Feedback:</label>
+        <textarea rows="5" placeholder="Enter your feedback"></textarea>
+
+        <br><br>
+
+        <button type="submit">Submit Feedback</button>
+
+    </form>
+
+    <a href="index.html">Back to Home</a>
+
+</div>
+
+</body>
+</html>
